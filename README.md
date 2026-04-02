@@ -148,4 +148,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 ---
 
-Made with ❤️ by [Ahad Bagwan](https://github.com/AhadBagwan)
+Made  by [Ahad Bagwan](https://github.com/AhadBagwan)
