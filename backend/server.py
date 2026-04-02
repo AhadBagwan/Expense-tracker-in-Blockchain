@@ -35,6 +35,17 @@ class Blockchain:
 # Initialize the blockchain
 blockchain = Blockchain()
 
+@app.route("/", methods=["GET"])
+def home():
+    return jsonify({
+        "status": "running",
+        "message": "Expense Tracker Blockchain API",
+        "endpoints": {
+            "GET /chain": "Get all blocks",
+            "POST /add_transaction": "Add a new expense block"
+        }
+    }), 200
+
 @app.route("/chain", methods=["GET"])
 def get_chain():
     return jsonify(blockchain.chain), 200
